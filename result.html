@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+
+<title>Survey Result</title>
+
+<link rel="stylesheet"
+href="{{ url_for('static', filename='style.css') }}">
+
+</head>
+
+<body>
+
+<div class="container">
+
+<h1>Thank You {{name}}</h1>
+
+<div class="card">
+
+<h2>Your Rating : {{rating}}</h2>
+
+<h2>Total Responses : {{total}}</h2>
+
+<h2>Average Rating : {{average}}</h2>
+
+<a href="/">Fill Another Survey</a>
+
+</div>
+
+</div>
+
+</body>
+</html>
