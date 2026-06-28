@@ -1,10 +1,10 @@
 📊 Survey Analysis System
 📸 Screenshots
--Survey Form
+- Survey Form
 
 <img width="1535" height="772" alt="survey form" src="https://github.com/user-attachments/assets/48c993c9-c200-4b07-95bc-83b314f5d466" />
 
--Result Page
+- Result Page
 
 <img width="1032" height="672" alt="result" src="https://github.com/user-attachments/assets/eb16a1e2-cfcc-4e95-9c84-0e60151b2955" />
 
@@ -29,36 +29,25 @@ Survey-Analysis/
 ✨ Key Features
 
 - Customer Satisfaction Survey Form
-User-friendly Interface
-Rating System (1–5)
-Collects User Information
-Stores Responses in a Text File
-Calculates Average Rating
-Displays Total Survey Responses
-Responsive Design using CSS
-Built using Flask Framework
+- User-friendly Interface
+- Rating System (1–5)
+- Collects User Information
+- Stores Responses in a Text File
+- Calculates Average Rating
+- Displays Total Survey Responses
+- Responsive Design using CSS
+- Built using Flask Framework
 
 🚀 Getting Started
 
 Prerequisites
--Python 3.x
--Flask
+- Python 3.x
+- Flask
 
-1. Clone the RepositoryCustomer Satisfaction Survey Form
-User-friendly Interface
-Rating System (1–5)
-Collects User Information
-Stores Responses in a Text File
-Calculates Average Rating
-Displays Total Survey Responses
-Responsive Design using CSS
-Built using Flask Framework
-git clone https://github.com/your-username/Survey-Analysis.git
-
-3. Install Flask
+2. Install Flask
 pip install flask
 
-5. Project Structure
+3. Project Structure
 
 Create the following folders:
 
@@ -71,19 +60,19 @@ Move the files into the correct folders.
 python app.py
 
 Open your browser:
-http://127.0.0.1:5000
+http://localhost:5000/
 
 ⚙️ How It Works
--User opens the survey form.
--Enters personal details.
--Selects a rating.
--Adds suggestions.
--Clicks Submit Survey.
--Flask stores the response in responses.txt.
--The application calculates:
+- User opens the survey form.
+- Enters personal details.
+- Selects a rating.
+- Adds suggestions.
+- Clicks Submit Survey.
+- Flask stores the response in responses.txt.
+- The application calculates:
    1.Total Responses
    2.Average Rating
--Results are displayed on the result page.
+- Results are displayed on the result page.
 
 📌 API Routes
 
@@ -91,16 +80,16 @@ http://127.0.0.1:5000
 
 
 🔒 Security Notes
--Basic form validation using HTML required fields.
--User input is handled through Flask's request.form.
--Data is stored locally in a text file.
--Suitable for learning purposes (not intended for production use).
+- Basic form validation using HTML required fields.
+- User input is handled through Flask's request.form.
+- Data is stored locally in a text file.
+- Suitable for learning purposes (not intended for production use).
 
 💻 Technologies Used
--Python
--Flask
--HTML5
--CSS3
+- Python
+- Flask
+- HTML5
+- CSS3
 
 📁 Files Description
 
