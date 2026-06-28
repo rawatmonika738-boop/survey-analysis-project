@@ -28,15 +28,15 @@ Survey-Analysis/
 
 ✨ Key Features
 
--Customer Satisfaction Survey Form
--User-friendly Interface
--Rating System (1–5)
--Collects User Information
--Stores Responses in a Text File
--Calculates Average Rating
--Displays Total Survey Responses
--Responsive Design using CSS
--Built using Flask Framework
+- Customer Satisfaction Survey Form
+User-friendly Interface
+Rating System (1–5)
+Collects User Information
+Stores Responses in a Text File
+Calculates Average Rating
+Displays Total Survey Responses
+Responsive Design using CSS
+Built using Flask Framework
 
 🚀 Getting Started
 
@@ -44,7 +44,15 @@ Prerequisites
 -Python 3.x
 -Flask
 
-1. Clone the Repository
+1. Clone the RepositoryCustomer Satisfaction Survey Form
+User-friendly Interface
+Rating System (1–5)
+Collects User Information
+Stores Responses in a Text File
+Calculates Average Rating
+Displays Total Survey Responses
+Responsive Design using CSS
+Built using Flask Framework
 git clone https://github.com/your-username/Survey-Analysis.git
 
 3. Install Flask
